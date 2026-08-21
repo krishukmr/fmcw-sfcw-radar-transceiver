@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Footprints") (type "KiCad") (uri "C:/Users/Admin/Documents/KiCad/Libraries/Kicad-STM32-master/Footprints") (options "") (descr ""))
+)
